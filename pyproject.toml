@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "epoch-sim"
+version = "0.2.0"
+description = "Имитационная модель смены ключей и политик допуска обновлений в парке киберфизических устройств"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.11"
+authors = [{name = "Alexander Kuzmin"}]
+# SciPy нужен формулам (epochsim/analytic.py), квантилям и потоку Вейбулла.
+# Автомат, имитация и тесты используют только стандартную библиотеку.
+dependencies = ["scipy"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["epochsim"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

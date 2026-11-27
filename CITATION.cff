@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Если вы используете этот код или результаты расчёта, сошлитесь на него так."
+title: "epoch-sim: имитационная модель смены ключей и политик допуска обновлений в парке киберфизических устройств"
+type: software
+version: 0.2.0
+license: Apache-2.0
+repository-code: "https://github.com/alexqzm/epoch-sim"
+authors:
+  - family-names: Kuzmin
+    given-names: Alexander
+    orcid: "https://orcid.org/0000-0002-0393-412X"
+keywords:
+  - software update
+  - cyber-physical systems
+  - key rotation
+  - key revocation
+  - software supply chain
+  - probabilistic model
+  - simulation
+  - device fleet
+references:
+  - type: software
+    title: "scii-verify: проверка квитанции допуска SCII на устройстве киберфизической системы"
+    repository-code: "https://github.com/alexqzm/scii-verify"
+    authors:
+      - family-names: Kuzmin
+        given-names: Alexander
+        orcid: "https://orcid.org/0000-0002-0393-412X"
