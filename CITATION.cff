@@ -3,6 +3,8 @@ message: "Если вы используете этот код или резул
 title: "epoch-sim: имитационная модель смены ключей и политик допуска обновлений в парке киберфизических устройств"
 type: software
 version: 0.2.0
+doi: 10.5281/zenodo.24624045
+date-released: 2026-11-28
 license: Apache-2.0
 repository-code: "https://github.com/alexqzm/epoch-sim"
 authors:

@@ -3,6 +3,11 @@
 Формат: [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/),
 версии по [SemVer](https://semver.org/lang/ru/).
 
+## [Unreleased]
+
+### Добавлено
+- DOI архива версии 0.2.0 на Zenodo (10.5281/zenodo.24624045) в README и `CITATION.cff`.
+
 ## [0.2.0] - 2026-11-28
 
 Первый выпуск, тег `v0.2.0`. Соответствует редакции статьи «Моделирование смены ключей и политик

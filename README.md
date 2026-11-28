@@ -1,6 +1,7 @@
 # epoch-sim
 
 [![tests](https://github.com/alexqzm/epoch-sim/actions/workflows/tests.yml/badge.svg)](https://github.com/alexqzm/epoch-sim/actions/workflows/tests.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24624045.svg)](https://doi.org/10.5281/zenodo.24624045)
 
 Имитационная модель и расчётные формулы к статье «Моделирование смены ключей и политик допуска
 обновлений в парке киберфизических устройств». Программа воспроизводит числа статьи и проверяет
@@ -132,8 +133,8 @@ Python 3.13.18 и SciPy 1.18.1. Тесты проходят на Python 3.11, 3.
 
 ## Как сослаться
 
-Метаданные для цитирования лежат в [`CITATION.cff`](CITATION.cff). Выходные данные статьи будут
-добавлены после её публикации, DOI архива появится после первого выпуска через Zenodo.
+Метаданные для цитирования лежат в [`CITATION.cff`](CITATION.cff). Версия 0.2.0 сохранена на Zenodo:
+[doi:10.5281/zenodo.24624045](https://doi.org/10.5281/zenodo.24624045). Выходные данные статьи будут добавлены после её публикации.
 
 ## Лицензия
 
@@ -153,4 +154,5 @@ stationary flow of device contacts, with an adversary who delivers genuine key s
 simulation does not use the formulas it checks, and `verify_article_numbers.py` compares 202
 numbers of the paper with the stored results and the formulas. Research prototype supporting the
 dissertation; the device automaton mirrors the receipt checks of
-[`scii-verify`](https://github.com/alexqzm/scii-verify).
+[`scii-verify`](https://github.com/alexqzm/scii-verify). Version 0.2.0 is archived on Zenodo:
+[doi:10.5281/zenodo.24624045](https://doi.org/10.5281/zenodo.24624045).
